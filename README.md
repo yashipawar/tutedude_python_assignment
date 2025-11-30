@@ -18,11 +18,3 @@ This is a minimal implementation of the Assignment 2 "PyFlow" ETL framework demo
 ## Tests
 pytest -q
 
-## Walkthrough video script (short)
-1. Intro (10s): Name and assignment purpose.
-2. Show repo structure (15s).
-3. Explain config.yaml and how it controls files (20s).
-4. Run pipeline and show logs (90s).
-5. Show resulting SQLite DB (open /mnt/data/pyflow_demo.db) or run a quick select (30s).
-6. Explain tests and run pytest (30s).
-7. Outro (10s).
