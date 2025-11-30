@@ -1,0 +1,18 @@
+# config/config.yaml
+database:
+  host: localhost
+  user: root
+  password: Yashi@1412
+  database: pyflow_demo
+  port: 3306
+
+files:
+  - path: sample_data/customers_sample.csv
+    type: csv
+    table: customers
+  - path: sample_data/covid_sample.json
+    type: json
+    table: covid
+
+etl:
+  chunk_size: 100000
